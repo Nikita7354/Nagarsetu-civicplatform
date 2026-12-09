@@ -1,0 +1,65 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+bower_components
+jspm_packages
+
+# Build output
+dist
+dist-ssr
+build
+.next
+out
+.nuxt
+.output
+.svelte-kit
+.vuepress/dist
+.astro
+coverage
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Cache
+.npm
+.cache
+.parcel-cache
+.vite
+.firebase
+.nyc_output
+.turbo
+.nx/cache
+
+# Runtime files
+pids
+*.pid
+*.pid.lock
+*.seed
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Miscellaneous
+*.local
+*.tgz
+.eslintcache
+.stylelintcache
