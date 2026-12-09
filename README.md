@@ -1,10 +1,10 @@
 # 🏙️ NagarSetu – Smart Civic Complaint Management System
 
-**NagarSetu** is a web-based civic complaint management platform designed to connect citizens with local administration. It allows users to report civic issues, track complaint status, and helps administrators manage and resolve complaints efficiently.
+**NagarSetu** is a web-based civic complaint management platform designed to connect citizens with local administration. It allows citizens to report civic issues, track complaint status, and helps administrators manage and resolve complaints efficiently.
 
 ## 🌐 Live Demo
 
-🚀 **[Visit NagarSetu – Live Website](https://nagar-setu-neelammalviya692-gmailcoms-projects.vercel.app/)**
+🚀 **[Visit NagarSetu – Live Website](https://nagarsetu-ff5b6.web.app)**
 
 ## 📌 Project Overview
 
@@ -40,8 +40,7 @@ Citizens can submit complaints related to local issues, while administrators can
 ## 📂 Project Structure
 
 ```text
-NagarSetu/
-│
+nagarsetu-civicplatfrom/
 ├── public/
 ├── src/
 │   ├── assets/
@@ -50,12 +49,13 @@ NagarSetu/
 │   ├── firebase.js
 │   ├── App.jsx
 │   └── main.jsx
-│
 ├── index.html
 ├── package.json
 ├── vite.config.js
 └── README.md
 ```
+
+*Note: The structure above is an example. Update it to match your actual project files.*
 
 ## 🚀 Installation & Setup
 
@@ -64,13 +64,13 @@ Follow these steps to run NagarSetu locally.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Neelam2004/NagarSetu.git
+git clone https://github.com/Nikita7354/nagarsetu-civicplatfrom.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd NagarSetu
+cd nagarsetu-civicplatfrom
 ```
 
 **3. Install dependencies**
@@ -109,10 +109,10 @@ Google Maps API is used for map-related functionality.
 
 ## 👩‍💻 Developer
 
-**Neelam Malviya**
+**Nikita Gupta**
 
-- GitHub: [Neelam2004](https://github.com/Neelam2004)
-- Project Repository: [NagarSetu](https://github.com/Neelam2004/NagarSetu)
+- **GitHub:** [Nikita7354](https://github.com/Nikita7354)
+- **Project Repository:** [nagarsetu-civicplatfrom](https://github.com/Nikita7354/nagarsetu-civicplatfrom)
 
 ---
 
